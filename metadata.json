@@ -1,0 +1,5 @@
+{
+  "name": "Eis-Rutscher",
+  "description": "Ein lustiges Spiel, bei dem Menschen über das Eis auf ein Ziel geschlittert werden. Unterstützt bis zu 4 Spieler.",
+  "requestFramePermissions": []
+}
